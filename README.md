@@ -1,0 +1,2 @@
+# mikoSMP
+MC SERVER
